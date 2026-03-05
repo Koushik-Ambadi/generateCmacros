@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataSource FormatVersion="1" MinRelease="R2014a" Arch="win64">
+    <Object Class="DD.ENTRY">
+        <P Name="Name" Class="char">GetSet_CodeGen_InputBus</P>
+        <P Name="UUID" Class="char">6a77fa69-a174-4929-bac0-da427904758a</P>
+        <P Name="Namespace" Class="char">dacaf35e-55a5-454d-a7c1-93db038a210e</P>
+        <P Name="LastMod" Class="char">20251107T082320.849548</P>
+        <P Name="LastModBy" Class="char">Niharika</P>
+        <P Name="IsDerived" Class="char">0</P>
+        <P Name="Value">
+            <Element Class="Simulink.Bus">
+                <P Name="Alignment" Class="double">-1.0</P>
+                <P Name="PreserveElementDimensions" Class="logical">0</P>
+                <P Name="Elements_internal" Dimension="4*1">
+                    <Element Class="Simulink.BusElement">
+                        <P Name="Min_internal" Class="double" Dimension="0*0"/>
+                        <P Name="Max_internal" Class="double" Dimension="0*0"/>
+                        <P Name="DimensionsMode" Class="char">Fixed</P>
+                        <P Name="SamplingMode" Class="char">Sample based</P>
+                        <P Name="SampleTime" Class="double">-1.0</P>
+                        <P Name="Description" Class="char"/>
+                        <P Name="DocUnits" Class="char"/>
+                        <P Name="Name" Class="char">Input_1</P>
+                        <P Name="DataType_internal" Class="char">double</P>
+                        <P Name="Complexity" Class="char">real</P>
+                        <P Name="Dimensions" Class="double">1.0</P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataScope" Class="char">Imported</P>
+                <P Name="HeaderFile" Class="char"/>
+            </Element>
+            <Element Class="Simulink.Bus">
+                <P Name="Alignment" Class="double">-1.0</P>
+                <P Name="PreserveElementDimensions" Class="logical">0</P>
+                <P Name="Elements_internal" Dimension="4*1">
+                    <Element Class="Simulink.BusElement">
+                        <P Name="Min_internal" Class="double" Dimension="0*0"/>
+                        <P Name="Max_internal" Class="double" Dimension="0*0"/>
+                        <P Name="DimensionsMode" Class="char">Fixed</P>
+                        <P Name="SamplingMode" Class="char">Sample based</P>
+                        <P Name="SampleTime" Class="double">-1.0</P>
+                        <P Name="Description" Class="char"/>
+                        <P Name="DocUnits" Class="char"/>
+                        <P Name="Name" Class="char">Input_2</P>
+                        <P Name="DataType_internal" Class="char">double</P>
+                        <P Name="Complexity" Class="char">real</P>
+                        <P Name="Dimensions" Class="double">1.0</P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataScope" Class="char">Imported</P>
+                <P Name="HeaderFile" Class="char"/>
+            </Element>            
+        </P>
+    </Object>
+    <Object Class="DD.ENTRY">
+        <P Name="Name" Class="char">GetSet_CodeGen_OutBus</P>
+        <P Name="UUID" Class="char">466bc2c2-84ac-40b7-bf30-04e8dd92ac0f</P>
+        <P Name="Namespace" Class="char">dacaf35e-55a5-454d-a7c1-93db038a210e</P>
+        <P Name="LastMod" Class="char">20251107T082311.858774</P>
+        <P Name="LastModBy" Class="char">Niharika</P>
+        <P Name="IsDerived" Class="char">0</P>
+        <P Name="Value">
+            <Element Class="Simulink.Bus">
+                <P Name="Alignment" Class="double">-1.0</P>
+                <P Name="PreserveElementDimensions" Class="logical">0</P>
+                <P Name="Elements_internal" Dimension="4*1">
+                    <Element Class="Simulink.BusElement">
+                        <P Name="Min_internal" Class="double" Dimension="0*0"/>
+                        <P Name="Max_internal" Class="double" Dimension="0*0"/>
+                        <P Name="DimensionsMode" Class="char">Fixed</P>
+                        <P Name="SamplingMode" Class="char">Sample based</P>
+                        <P Name="SampleTime" Class="double">-1.0</P>
+                        <P Name="Description" Class="char"/>
+                        <P Name="DocUnits" Class="char"/>
+                        <P Name="Name" Class="char">Output_4</P>
+                        <P Name="DataType_internal" Class="char">double</P>
+                        <P Name="Complexity" Class="char">real</P>
+                        <P Name="Dimensions" Class="double">1.0</P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataScope" Class="char">Auto</P>
+                <P Name="HeaderFile" Class="char"/>
+            </Element>
+        </P>
+    </Object>
+    <Object Class="DD.ENTRY">
+        <P Name="Name" Class="char">Calibration_1</P>
+        <P Name="UUID" Class="char">3e69285d-5056-4762-956f-363a74723b19</P>
+        <P Name="Namespace" Class="char">dacaf35e-55a5-454d-a7c1-93db038a210e</P>
+        <P Name="LastMod" Class="char">20251107T082635.637158</P>
+        <P Name="LastModBy" Class="char">Niharika</P>
+        <P Name="IsDerived" Class="char">0</P>
+        <P Name="Value">
+            <Element Class="Simulink.Parameter">
+                <P Name="Value" Class="double" Dimension="0*0"/>
+                <P Name="CoderInfo">
+                    <Element Class="Simulink.CoderInfo">
+                        <P Name="HasCoderInfo" Class="logical">1</P>
+                        <P Name="StorageClass" Class="char">ImportedExtern</P>
+                        <P Name="TypeQualifier" Class="char"/>
+                        <P Name="Alias" Class="char"/>
+                        <P Name="Alignment" Class="double">-1.0</P>
+                        <P Name="IsCSCPackageOverridden" Class="logical">0</P>
+                        <P Name="CSCPackageName" Class="char">Simulink</P>
+                        <P Name="ParameterOrSignal" Class="char">Parameter</P>
+                        <P Name="CustomStorageClass" Class="char">Default</P>
+                        <P Name="CustomAttributes">
+                            <Element Class="SimulinkCSC.AttribClass_Simulink_Default"/>
+                        </P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataType" Class="char">auto</P>
+                <P Name="Min" Class="double" Dimension="0*0"/>
+                <P Name="Max" Class="double" Dimension="0*0"/>
+                <P Name="DocUnits" Class="char"/>
+                <P Name="Complexity" Class="char">real</P>
+                <P Name="Dimensions" Class="double" Dimension="1*2">0.0 0.0</P>
+            </Element>
+        </P>
+    </Object>
+    <Object Class="DD.ENTRY">
+        <P Name="Name" Class="char">Configuration_1</P>
+        <P Name="UUID" Class="char">6ebb50bb-ed21-4eb9-839a-b56797e9e8a1</P>
+        <P Name="Namespace" Class="char">dacaf35e-55a5-454d-a7c1-93db038a210e</P>
+        <P Name="LastMod" Class="char">20251107T082656.072616</P>
+        <P Name="LastModBy" Class="char">Niharika</P>
+        <P Name="IsDerived" Class="char">0</P>
+        <P Name="Value">
+            <Element Class="Simulink.Parameter">
+                <P Name="Value" Class="double" Dimension="0*0"/>
+                <P Name="CoderInfo">
+                    <Element Class="Simulink.CoderInfo">
+                        <P Name="HasCoderInfo" Class="logical">1</P>
+                        <P Name="StorageClass" Class="char">Custom</P>
+                        <P Name="TypeQualifier" Class="char"/>
+                        <P Name="Alias" Class="char"/>
+                        <P Name="Alignment" Class="double">-1.0</P>
+                        <P Name="IsCSCPackageOverridden" Class="logical">0</P>
+                        <P Name="CSCPackageName" Class="char">Simulink</P>
+                        <P Name="ParameterOrSignal" Class="char">Parameter</P>
+                        <P Name="CustomStorageClass" Class="char">Define</P>
+                        <P Name="CustomAttributes">
+                            <Element Class="SimulinkCSC.AttribClass_Simulink_Define">
+                                <P Name="HeaderFile" Class="char"/>
+                            </Element>
+                        </P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataType" Class="char">auto</P>
+                <P Name="Min" Class="double" Dimension="0*0"/>
+                <P Name="Max" Class="double" Dimension="0*0"/>
+                <P Name="DocUnits" Class="char"/>
+                <P Name="Complexity" Class="char">real</P>
+                <P Name="Dimensions" Class="double" Dimension="1*2">0.0 0.0</P>
+            </Element>
+        </P>
+    </Object>
+    <Object Class="DD.ENTRY">
+        <P Name="Name" Class="char">Input_5</P>
+        <P Name="UUID" Class="char">e07cdc94-65d3-4e86-ad3b-dd6d81011526</P>
+        <P Name="Namespace" Class="char">dacaf35e-55a5-454d-a7c1-93db038a210e</P>
+        <P Name="LastMod" Class="char">20251107T084056.940426</P>
+        <P Name="LastModBy" Class="char">Niharika</P>
+        <P Name="IsDerived" Class="char">0</P>
+        <P Name="Value">
+            <Element Class="Simulink.Parameter">
+                <P Name="Value" Class="double" Dimension="0*0"/>
+                <P Name="CoderInfo">
+                    <Element Class="Simulink.CoderInfo">
+                        <P Name="HasCoderInfo" Class="logical">1</P>
+                        <P Name="StorageClass" Class="char">Custom</P>
+                        <P Name="TypeQualifier" Class="char"/>
+                        <P Name="Alias" Class="char"/>
+                        <P Name="Alignment" Class="double">-1.0</P>
+                        <P Name="IsCSCPackageOverridden" Class="logical">0</P>
+                        <P Name="CSCPackageName" Class="char">Simulink</P>
+                        <P Name="ParameterOrSignal" Class="char">Parameter</P>
+                        <P Name="CustomStorageClass" Class="char">GetSet</P>
+                        <P Name="CustomAttributes">
+                            <Element Class="SimulinkCSC.AttribClass_Simulink_GetSet">
+                                <P Name="HeaderFile" Class="char"/>
+                                <P Name="PreserveDimensions" Class="logical">0</P>
+                                <P Name="GetFunction" Class="char"/>
+                                <P Name="SetFunction" Class="char">set_$N</P>
+                            </Element>
+                        </P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataType" Class="char">Bus: GetSet_CodeGen_InputBus</P>
+                <P Name="Min" Class="double" Dimension="0*0"/>
+                <P Name="Max" Class="double" Dimension="0*0"/>
+                <P Name="DocUnits" Class="char"/>
+                <P Name="Complexity" Class="char">real</P>
+                <P Name="Dimensions" Class="double" Dimension="1*2">0.0 0.0</P>
+            </Element>
+        </P>
+    </Object>
+    <Object Class="DD.ENTRY">
+        <P Name="Name" Class="char">Output_5</P>
+        <P Name="UUID" Class="char">7b2fbed7-ed25-41fd-9524-a0ccb1bc9259</P>
+        <P Name="Namespace" Class="char">dacaf35e-55a5-454d-a7c1-93db038a210e</P>
+        <P Name="LastMod" Class="char">20251107T084104.701864</P>
+        <P Name="LastModBy" Class="char">Niharika</P>
+        <P Name="IsDerived" Class="char">0</P>
+        <P Name="Value">
+            <Element Class="Simulink.Parameter">
+                <P Name="Value" Class="double" Dimension="0*0"/>
+                <P Name="CoderInfo">
+                    <Element Class="Simulink.CoderInfo">
+                        <P Name="HasCoderInfo" Class="logical">1</P>
+                        <P Name="StorageClass" Class="char">Custom</P>
+                        <P Name="TypeQualifier" Class="char"/>
+                        <P Name="Alias" Class="char"/>
+                        <P Name="Alignment" Class="double">-1.0</P>
+                        <P Name="IsCSCPackageOverridden" Class="logical">0</P>
+                        <P Name="CSCPackageName" Class="char">Simulink</P>
+                        <P Name="ParameterOrSignal" Class="char">Parameter</P>
+                        <P Name="CustomStorageClass" Class="char">GetSet</P>
+                        <P Name="CustomAttributes">
+                            <Element Class="SimulinkCSC.AttribClass_Simulink_GetSet">
+                                <P Name="HeaderFile" Class="char"/>
+                                <P Name="PreserveDimensions" Class="logical">0</P>
+                                <P Name="GetFunction" Class="char">get_$N</P>
+                                <P Name="SetFunction" Class="char"/>
+                            </Element>
+                        </P>
+                    </Element>
+                </P>
+                <P Name="Description" Class="char"/>
+                <P Name="DataType" Class="char">Bus: GetSet_CodeGen_OutBus</P>
+                <P Name="Min" Class="double" Dimension="0*0"/>
+                <P Name="Max" Class="double" Dimension="0*0"/>
+                <P Name="DocUnits" Class="char"/>
+                <P Name="Complexity" Class="char">real</P>
+                <P Name="Dimensions" Class="double" Dimension="1*2">0.0 0.0</P>
+            </Element>
+        </P>
+    </Object>
+    <Object Class="DD.Dictionary">
+        <P Name="AccessBaseWorkspace" Class="logical">0</P>
+    </Object>
+</DataSource>
